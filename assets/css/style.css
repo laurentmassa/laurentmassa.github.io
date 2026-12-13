@@ -288,3 +288,8 @@ main>.conteneur>section.rubrique {display:block;}
 main>.conteneur>section.rubrique h3 {margin-bottom:1rem;}
 main>.conteneur>.linkedin {border-radius:14px;margin-bottom:2rem;}
 @media(max-width:760px){.navigation{flex-direction:column;gap:.8rem}.navigation__liens{justify-content:center}.accueil .hero__grille{padding-top:2rem}.projet,.projet:nth-child(even){grid-template-columns:1fr;gap:1rem}.projet:nth-child(even) img{order:0}.projet img{height:200px}.hero--interne h1{padding:2rem 0}.carte-map{height:280px}}
+
+
+/* Vidéo de présentation */
+.section--video { padding: 2.5rem 0 0; }
+.video-portfolio { display: block; width: 100%; max-width: 760px; height: auto; margin-inline: auto; border-radius: 20px; background: var(--peche); }
